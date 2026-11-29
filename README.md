@@ -1,5 +1,8 @@
 # 明窗（mingchuang）— LightTable 收编版
 
+![upstream](https://github.com/LightTable/LightTable) · license `MIT` · community preservation fork
+
+
 > 原项目：[LightTable/LightTable](https://github.com/LightTable/LightTable)（11,683★）· The Light Table IDE ⛺。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
